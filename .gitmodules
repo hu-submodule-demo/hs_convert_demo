@@ -1,0 +1,3 @@
+[submodule "hs_convert"]
+	path = hs_convert
+	url = https://github.com/hu-submodule/hs_convert.git
